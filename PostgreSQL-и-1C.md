@@ -29,3 +29,12 @@ yum install postgrespro-1c-15-contrib
 /opt/pgpro/1c-15/bin/pg-setup service enable
 /opt/pgpro/1c-15/bin/pg-setup service start
 ```
+## Настройка
+[Особенности использования PostgreSQL (сайт ИТС)](https://its.1c.ru/db/metod8dev#browse:13:-1:3190:3197)
+
+[Настройки PostgreSQL для работы с 1С:Предприятием. Часть 1 ](https://kb.1c.ru/articleView.jsp?id=23)
+
+[Настройки PostgreSQL для работы с «1С:Предприятие». Часть 2](https://kb.1c.ru/articleView.jsp?id=91)
+
+## Документация
+[Документация PostgreSQL и Postgres Pro](https://postgrespro.ru/docs)
