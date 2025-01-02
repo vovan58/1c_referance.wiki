@@ -1,3 +1,7 @@
+## Получение postgresql для 1С
+
+С сайта 1С : [PostgreSQL](https://releases.1c.ru/project/AddCompPostgre)
+
 Ссылка для получения PostgresPro [https://1c.postgres.ru/](https://1c.postgres.ru/)
 
 Установка 15 релиза :
