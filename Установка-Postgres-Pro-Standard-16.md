@@ -4,33 +4,35 @@ Postgres Pro Standard 16
 Поддерживаемые конфигурации: версии операционной системы и архитектуры
 
 rhel 8: aarch64, x86_64
-rhel 9: aarch64, x86_64
-Инструкции по установке
 
+rhel 9: aarch64, x86_64
+
+Инструкции по установке
+```
 wget https://repo.postgrespro.ru/std/std-16/keys/pgpro-repo-add.sh
 sh pgpro-repo-add.sh
-
+```
 Если наш продукт единственный Postgres на вашей машине и вы хотите сразу получить готовую к употреблению базу:
-
+```
 yum install postgrespro-std-16
-
+```
 Если у вас уже установлен другой Postgres и вы хотите чтобы он продолжал работать параллельно (в том числе и для апгрейда с более старой major-версии):
-
+```
 yum install postgrespro-std-16-contrib
 /opt/pgpro/std-16/bin/pg-setup initdb
 /opt/pgpro/std-16/bin/pg-setup service enable
 /opt/pgpro/std-16/bin/pg-setup service start
-
+```
 Если вы хотите создать базу пригодную для использования с продуктами 1С:
-
+```
 yum install postgrespro-std-16-contrib
 /opt/pgpro/std-16/bin/pg-setup initdb --tune=1c
 /opt/pgpro/std-16/bin/pg-setup service enable
 /opt/pgpro/std-16/bin/pg-setup service start
-
+```
 В состав Postgres Pro Standard входят многочисленные дополнительные компоненты, которые могут быть установлены с помощью yum после установки собственно Postgres
 Компоненты
-
+```
 hypopg-std-16 1.4.1
 hypopg-std-16-test 1.4.1
 libbacktrace 1.0
@@ -101,3 +103,4 @@ libaio1 0.3.115
 liblz4-1_7 131
 liblz4-devel 131
 libsybdb5 1.1.36
+```
