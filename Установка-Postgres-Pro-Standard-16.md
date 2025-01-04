@@ -2,7 +2,10 @@
 
 Postgres Pro Standard 16
 
-## rhel
+<details>
+
+<summary>rhel</summary>
+
 Поддерживаемые конфигурации: версии операционной системы и архитектуры
 
 rhel 8: aarch64, x86_64
@@ -106,7 +109,11 @@ liblz4-1_7 131
 liblz4-devel 131
 libsybdb5 1.1.36
 ```
-## ubuntu
+</details>
+
+<details>
+
+<summary>ubuntu</summary>
 Поддерживаемые конфигурации: версии операционной системы и архитектуры
 ```
 ubuntu 20.04: aarch64, x86_64
@@ -211,3 +218,7 @@ liblz4-1_7 131
 liblz4-devel 131
 libsybdb5 1.1.36
 ```
+</details>
+
+[Установка Postgresql (СУБД Postgres Pro Standard 15) с разделением по разным дискам на RED OS 7.3](https://dzen.ru/a/ZWHzYU7GY1IBwlze?ysclid=m5h8xxlq4h316808760)
+
