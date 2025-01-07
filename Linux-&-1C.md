@@ -3,6 +3,8 @@
 
 [Настройка сети на Ubuntu](https://sysadminium.ru/adm_serv_linux-network_setup_on_ubuntu/?ysclid=m5ipd054au551833734) - важна правильная установка на файлы netplan - доступ на чтение запись исполнение закрыт всем, кроме владельца.
 
+[Настройка сети Netplan в Ubuntu](https://losst.pro/nastrojka-seti-netplan-v-ubuntu)
+
 [Ventoy — мультизагрузка образов OS с преферансом и куртизанками](https://habr.com/ru/companies/ruvds/articles/584670/)
 
 [Как установить рабочий стол (GUI) на Ubuntu Server](https://wiki.merionet.ru/articles/kak-ustanovit-rabochij-stol-gui-na-ubuntu-server?ysclid=m5is90sfup531800749)
