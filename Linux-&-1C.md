@@ -4,3 +4,9 @@
 [Настройка сети на Ubuntu](https://sysadminium.ru/adm_serv_linux-network_setup_on_ubuntu/?ysclid=m5ipd054au551833734) - важна правильная установка на файлы netplan - доступ на чтение запись исполнение закрыт всем, кроме владельца.
 
 [Ventoy — мультизагрузка образов OS с преферансом и куртизанками](https://habr.com/ru/companies/ruvds/articles/584670/)
+
+[Как установить рабочий стол (GUI) на Ubuntu Server](https://wiki.merionet.ru/articles/kak-ustanovit-rabochij-stol-gui-na-ubuntu-server?ysclid=m5is90sfup531800749)
+
+[Установка графической оболочки XFCE на Ubuntu](https://timeweb.cloud/docs/unix-guides/install-xfce-gui-ubuntu)
+
+[Установка сервера 1С + PostgreSQL на Linux Ubuntu](https://www.dmosk.ru/miniinstruktions.php?mini=1c-ubuntu&ysclid=m5mn1g5d40363461197)
