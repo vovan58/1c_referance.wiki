@@ -11,4 +11,6 @@
 
 [Установка графической оболочки XFCE на Ubuntu](https://timeweb.cloud/docs/unix-guides/install-xfce-gui-ubuntu)
 
+[Как установить и настроить X2Go (XFCE) через SSH на Ubuntu 22.04](https://vaiti.io/kak-ustanovit-i-nastroit-x2go/)
+
 [Установка сервера 1С + PostgreSQL на Linux Ubuntu](https://www.dmosk.ru/miniinstruktions.php?mini=1c-ubuntu&ysclid=m5mn1g5d40363461197)
