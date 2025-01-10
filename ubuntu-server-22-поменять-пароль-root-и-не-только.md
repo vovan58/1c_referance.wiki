@@ -41,5 +41,5 @@ $ sudo nano /etc/ssh/sshd_config
 ## Генерация ключей
 
 ssh-keygen -t rsa -b 4096 -C "my-secure-passphrase" -f "~/.ssh/my_key" 
-
+[из Как сгенерировать SSH-ключи в Ubuntu?](https://translated.turbopages.org/proxy_u/en-ru.ru.c1588eba-67814b4b-34137f17-74722d776562/https/www.tutorialspoint.com/how-to-generate-ssh-keys-on-ubuntu)
 
