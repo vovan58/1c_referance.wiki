@@ -15,6 +15,14 @@
 
 [Установка сервера 1С + PostgreSQL на Linux Ubuntu](https://www.dmosk.ru/miniinstruktions.php?mini=1c-ubuntu&ysclid=m5mn1g5d40363461197)
 Здесь есть особенность - порт haspd Ubuntu 22.04 - 1947. Необходимо настроить firewall :
-
-sudo 
+```
+sudo netstat -ntlp | grep LISTEN 
+sudo ufw allow 22
+sudo ufw status
+sudo ufw app list
+sudo ufw enable
+sudo ufw status verbose
+sudo ufw allow 1947
+sudo ufw status verbose
+```
 
