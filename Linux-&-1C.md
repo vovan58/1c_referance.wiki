@@ -25,4 +25,4 @@ sudo ufw status verbose
 sudo ufw allow 1947
 sudo ufw status verbose
 ```
-
+[Установка драйверов HASP в линукс](http://www.gilev.ru/hasplinux/?ysclid=m5sqmc7bja75890110)
