@@ -14,3 +14,7 @@
 [Как установить и настроить X2Go (XFCE) через SSH на Ubuntu 22.04](https://vaiti.io/kak-ustanovit-i-nastroit-x2go/)
 
 [Установка сервера 1С + PostgreSQL на Linux Ubuntu](https://www.dmosk.ru/miniinstruktions.php?mini=1c-ubuntu&ysclid=m5mn1g5d40363461197)
+Здесь есть особенность - порт haspd Ubuntu 22.04 - 1947. Необходимо настроить firewall :
+
+sudo 
+
