@@ -17,4 +17,10 @@ lsblk -io KNAME,TYPE,SIZE,MODEL,FSTYPE,UUID,MOUNTPOINT
 Что смонтировано : `mount`
 
 
+## Права и владельцы
+[Команда chmod Linux](https://losst.pro/komanda-chmod-linux?pplrurl=1) - права
+
+[Команда chown Linux](https://losst.pro/komanda-chown-linux) - владельцы
+
+
 
