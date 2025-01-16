@@ -31,7 +31,7 @@ yum install postgrespro-1c-15-contrib
 ```
 
 ## Установка 16 релиза PostgresPro на Ubuntu
-
+<details>
 Продукт
 
 Postgres Pro Standard 16
@@ -139,6 +139,7 @@ liblz4-1_7 131
 liblz4-devel 131
 libsybdb5 1.1.36
 ```
+</details>
 
 ## Настройка
 [Особенности использования PostgreSQL (сайт ИТС)](https://its.1c.ru/db/metod8dev#browse:13:-1:3190:3197)
@@ -146,6 +147,11 @@ libsybdb5 1.1.36
 [Настройки PostgreSQL для работы с 1С:Предприятием. Часть 1 ](https://kb.1c.ru/articleView.jsp?id=23)
 
 [Настройки PostgreSQL для работы с «1С:Предприятие». Часть 2](https://kb.1c.ru/articleView.jsp?id=91)
+
+[Подключение сервером 1С к PostgreSQL на нестандартном порту](http://www.gilev.ru/adr1cpg/)
+
+[Подключение ИБ 1С через unix-сокет PostgreSQL](http://www.gilev.ru/unixsocket/)
+
 
 ## Документация
 [Документация PostgreSQL и Postgres Pro](https://postgrespro.ru/docs)
