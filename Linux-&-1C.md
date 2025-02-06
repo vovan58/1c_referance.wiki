@@ -18,6 +18,11 @@
 
 <summary>Cервер ИБП nut</summary>
 [Настройка ИБП на Linux](https://ghost.im/posts/linux-ups/)
+
+[UPSMON-PRO Linux](https://upsmonpro.com/)
+
+[Настройка Network UPS Tools на Ubuntu Server 22.04](https://wiki.enchtex.info/howto/ubuntu/ubuntu22.04_nut_standalone)
+
 </details>
 
 ### PostgreSQL - (PostgresPro)
