@@ -14,8 +14,12 @@
 
 </details>
 
-### сервер ИБП nut
+<details>
+
+<summary>Cервер ИБП nut</summary>
 [Настройка ИБП на Linux](https://ghost.im/posts/linux-ups/)
+</details>
+
 ### PostgreSQL - (PostgresPro)
 ### Apache 
 ### nginx
