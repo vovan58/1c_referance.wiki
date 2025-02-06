@@ -1,4 +1,27 @@
+## Сервисы Linux Server для работы с 1С и особенности
+### ssh - sshd
+### HASP
+### сервер времени ntp
+[Как установить, изменить время и часовой пояс в CentOS 7, 8](https://serveradmin.ru/ustanovka-nastroyka-i-sinhronizatsiya-vremeni-v-centos/?ysclid=m6tp6vla3z931293380)
 
+[Установка и настройка NTP-сервера chrony на Rocky Linux / CentOS](https://www.dmosk.ru/miniinstruktions.php?mini=ntp-server-centos&ysclid=m6tp6y2bi6458669625) - и установка клиента в Windows!!!
+
+[Синхронизация времени по NTP](https://help.ubuntu.ru/wiki/%D1%80%D1%83%D0%BA%D0%BE%D0%B2%D0%BE%D0%B4%D1%81%D1%82%D0%B2%D0%BE_%D0%BF%D0%BE_ubuntu_server/%D1%81%D0%B5%D1%82%D1%8C/ntp)
+
+[NTP сервер на Linux Ubuntu](https://www.dmosk.ru/miniinstruktions.php?mini=ntp-server-ubuntu&ysclid=m6tqbbuyy2569800075)
+
+
+### сервер ИБП nut
+[Настройка ИБП на Linux](https://ghost.im/posts/linux-ups/)
+### PostgreSQL - (PostgresPro)
+### Apache 
+### nginx
+### сервер 1С
+### фиктивный X-сервер (для работы с конфигуратором в пакетном режиме)
+### X2Go сервер для удаленного графического доступа к серверу
+
+
+## Рабочие материалы
 [Linux - начинающим. Установка и первоначальная настройка Ubuntu 22.04 LTS для сервера](https://interface31.ru/tech_it/2022/10/linux-nachinayushhim-ustanovka-i-pervonachal-naya-nastroyka-ubuntu-2204-lts-dlya-servera.html)
 
 [Настройка сети на Ubuntu](https://sysadminium.ru/adm_serv_linux-network_setup_on_ubuntu/?ysclid=m5ipd054au551833734) - важна правильная установка на файлы netplan - доступ на чтение запись исполнение закрыт всем, кроме владельца.
