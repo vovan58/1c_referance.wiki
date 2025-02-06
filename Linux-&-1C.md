@@ -1,7 +1,9 @@
 ## Сервисы Linux Server для работы с 1С и особенности
 ### ssh - sshd
 ### HASP
-### сервер времени ntp
+<details>
+
+<summary>Cервер времени ntp</summary>
 [Как установить, изменить время и часовой пояс в CentOS 7, 8](https://serveradmin.ru/ustanovka-nastroyka-i-sinhronizatsiya-vremeni-v-centos/?ysclid=m6tp6vla3z931293380)
 
 [Установка и настройка NTP-сервера chrony на Rocky Linux / CentOS](https://www.dmosk.ru/miniinstruktions.php?mini=ntp-server-centos&ysclid=m6tp6y2bi6458669625) - и установка клиента в Windows!!!
@@ -10,6 +12,7 @@
 
 [NTP сервер на Linux Ubuntu](https://www.dmosk.ru/miniinstruktions.php?mini=ntp-server-ubuntu&ysclid=m6tqbbuyy2569800075)
 
+</details>
 
 ### сервер ИБП nut
 [Настройка ИБП на Linux](https://ghost.im/posts/linux-ups/)
