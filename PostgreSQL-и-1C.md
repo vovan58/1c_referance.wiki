@@ -152,6 +152,9 @@ libsybdb5 1.1.36
 
 [Подключение ИБ 1С через unix-сокет PostgreSQL](http://www.gilev.ru/unixsocket/)
 
+## Бэкапы
+
+[Резервное копирование PostgreSQL (Моск)](https://www.dmosk.ru/miniinstruktions.php?mini=postgresql-dump)
 
 ## Документация
 [Документация PostgreSQL и Postgres Pro](https://postgrespro.ru/docs)
