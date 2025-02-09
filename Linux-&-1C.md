@@ -17,6 +17,8 @@
 <details>
 
 <summary>Cервер ИБП nut</summary>
+[Настройка с нуля сервиса управления ИБП Network UPS Tools (NUT) для управления локально подключенным ИБП](https://habr.com/ru/articles/443736/) - the best
+
 [Настройка ИБП на Linux](https://ghost.im/posts/linux-ups/)
 
 [UPSMON-PRO Linux](https://upsmonpro.com/)
