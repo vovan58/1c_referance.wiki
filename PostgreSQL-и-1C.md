@@ -156,5 +156,9 @@ libsybdb5 1.1.36
 
 [Резервное копирование PostgreSQL (Моск)](https://www.dmosk.ru/miniinstruktions.php?mini=postgresql-dump)
 
+## Регламентные операции
+[Настройка регламентов PostgreSQL](http://www.gilev.ru/pgreglament/)
+
 ## Документация
+
 [Документация PostgreSQL и Postgres Pro](https://postgrespro.ru/docs)
