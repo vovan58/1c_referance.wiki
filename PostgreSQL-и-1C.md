@@ -162,3 +162,84 @@ libsybdb5 1.1.36
 ## Документация
 
 [Документация PostgreSQL и Postgres Pro](https://postgrespro.ru/docs)
+
+## Сброс пароля 
+[Как сбросить пароль PostgreSQL](https://progpython.ru/stati/prochee/bazy-dannyh/17363/kak-sbrosit-parol-postgresql-poshagovoe-rukovodstvo-dlya-novichkov/?ysclid=m74mt2xs71693484360)
+
+[PostgreSQL – сброс пароля для Postgres](https/www.geeksforgeeks.org/postgresql-reset-password-for-postgres/)
+
+PostgreSQL – сброс пароля для Postgres
+Последнее обновление : 08 ноября 2024 г.
+
+При работе с Базами данных PostgreSQL иногда мы можем забывать Пароль администратора PostgreSQL или его необходимо изменить. В таких случаях крайне важно знать правильный процесс сброса пароля. Сброс пароля PostgreSQL необходим для обеспечения безопасности нашей системы баз данных во время восстановления доступа.
+
+В этом руководстве мы представим подробный пошаговый процесс, чтобы сбросить пароль пользователя PostgreSQL, измените метод аутентификации в файле pg_hba.conf и восстановите нашу систему до ее настройка аутентификации по умолчанию. Выполните следующие действия, чтобы безопасно обновите пароль PostgreSQL и с легкостью возвращайтесь к управлению нашей базой данных.
+Понимание системы аутентификации PostgreSQL
+
+[PostgreSQL ](https://translated.turbopages.org/proxy_u/en-ru.ru.2e44dfed-67af1b9e-aa4c7058-74722d776562/https/www.geeksforgeeks.org/what-is-postgresql-introduction/)использует файл pg_hba.conf для управления аутентификация на основе хоста, определяющая, как пользователи могут подключаться к [База данных](https://translated.turbopages.org/proxy_u/en-ru.ru.2e44dfed-67af1b9e-aa4c7058-74722d776562/https/www.geeksforgeeks.org/what-is-database/)система. В файл pg_hba.conf обычно находится в каталоге данных нашей системы Установка PostgreSQL (например, C:\Program Files\PostgreSQL\12\data в Windows). hba В pg_hba.conf означает аутентификация на основе хоста, которая позволяет нам контролировать доступ пользователей и аутентификацию методы.
+
+Когда пароль забыт, мы можем изменить метод аутентификации чтобы разрешить вход без пароля. Вот как мы можем сбросьте пароль для пользователя postgres и вернитесь к правильная конфигурация.
+Пошаговый процесс сброса пароля пользователя PostgreSQL
+
+Выполните следующие действия, чтобы сбросить пароль для пользователя postgres:
+Шаг 1: Создайте резервную копию файла pg_hba.conf
+
+Перед внесением каких-либо изменений рекомендуется создать резервную копию файла pg_hba.conf. Это гарантирует, что мы сможем восстановить исходный файл позже. Мы можем либо скопировать файл в другой каталог, либо просто переименовать его для целей резервного копирования. Например, мы можем переименовать его как pg_hba.conf.bk.
+Шаг 2: Измените файл pg_hba.conf для входа без пароля
+
+Теперь нам нужно изменить файл pg_hba.conf, чтобы разрешить подключения без ввода пароля. Этот шаг временно изменяет метод аутентификацииОтmd5 (аутентификация по паролю) на trust (аутентификация без пароля). Найдите следующий раздел в pg_hba.conf файл:
+
+# TYPE  DATABASE        USER            ADDRESS                 METHOD
+
+# IPv4 local connections:
+host    all             all             127.0.0.1/32            trust
+
+# IPv6 local connections:
+host    all             all             ::1/128                 trust
+
+# Allow replication connections from localhost, by a user with the
+# replication privilege.
+
+host    replication     all             127.0.0.1/32            trust
+
+host    replication     all             ::1/128                 trust
+
+Шаг 3: Перезапустите сервер[ PostgreSQL](https://translated.turbopages.org/proxy_u/en-ru.ru.2e44dfed-67af1b9e-aa4c7058-74722d776562/https/www.geeksforgeeks.org/what-is-postgresql-introduction/)
+
+После изменения метода аутентификации PostgreSQL сервер необходимо перезапустить, чтобы применить изменения. На Компьютер с Windows мы можем перезапустить Службу PostgreSQL из Услуги панель. В качестве альтернативы мы можем перезапустить сервер напрямую, используя следующую команду в Терминал Windows:
+
+pg_ctl -D "C:\Program Files\PostgreSQL\12\data" restart
+
+“C:\Program Files \ PostgreSQL \12 \data” - это каталог данных. Убедитесь, что мы заменим "C:\Program Files\PostgreSQL\12\data" с правильным путем к нашему Каталог данных PostgreSQL.
+Шаг 4: Подключитесь к базе данных PostgreSQL без пароля
+
+Наконец-то подключитесь к Базе данных PostgreSQL серверу с помощью любого инструмента, такого как [psql ](https://translated.turbopages.org/proxy_u/en-ru.ru.2e44dfed-67af1b9e-aa4c7058-74722d776562/https/www.geeksforgeeks.org/postgresql-psql-commands/)илиpgAdmin(В pgAdmin нажимаем ok, пока нам предлагается ввести пароль, ничего не вводя в поле):
+
+psql -U postgres
+
+На этом этапе у нас не будет запрашиваться никакой аутентификация.
+Шаг 5: Измените пароль PostgreSQL
+
+После подключения к Базе данных PostgreSQL мы можем установить новый пароль для postgres пользователь. Используйте следующую команду [SQL ](https://translated.turbopages.org/proxy_u/en-ru.ru.2e44dfed-67af1b9e-aa4c7058-74722d776562/https/www.geeksforgeeks.org/what-is-sql/).
+
+ALTER USER postgres WITH PASSWORD 'new_password';
+
+Замените 'new_password' на новый пароль, который мы хотим установить. Мы должны увидеть вывод, подтверждающий обновление пароля, как показано ниже:
+
+Шаг 6: Восстановите файл pg_hba.conf
+
+Теперь перезапустите Сервер базы данных PostgreSQL. На этом этапе мы можем подключиться к Сервер базы данных PostgreSQL с новым паролем. После сброса Пароль базы данных PostgreSQL, крайне важно вернуть метод [аутентификации ](https://translated.turbopages.org/proxy_u/en-ru.ru.2e44dfed-67af1b9e-aa4c7058-74722d776562/https/www.geeksforgeeks.org/difference-between-authentication-and-authorization/)обратно к md5 в файле pg_hba.conf в целях безопасности. Измените файл, чтобы он выглядел следующим образом:
+
+# IPv4 local connections:
+host    all             all             127.0.0.1/32            md5
+
+# IPv6 local connections:
+host    all             all             ::1/128                 md5
+
+Затем перезагрузите Конфигурацию PostgreSQL чтобы применить изменения:
+
+sudo -u postgres pg_ctl reload
+
+Заключение
+
+Сброс Пароля пользователя PostgreSQL это простой процесс, который включает изменение файл pg_hba.conf и временное разрешение входа без пароля. Выполнив эти действия, мы можем восстановить доступ к нашей базе данных PostgreSQL, установив новый пароль для postgres пользователь, и верните нашу систему в безопасное состояние, восстановив исходные настройки аутентификации. Этот процесс гарантирует, что наш Сброс пароля PostgreSQL будет безопасным и эффективным, позволяя нам управлять нашим [База данных](https://translated.turbopages.org/proxy_u/en-ru.ru.2e44dfed-67af1b9e-aa4c7058-74722d776562/https/www.geeksforgeeks.org/what-is-database/)уверенно.
