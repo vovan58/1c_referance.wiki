@@ -1,3 +1,5 @@
+[Установка OpenJDK на Linux](https://www.dmosk.ru/miniinstruktions.php?mini=openjdk-install)
+
 [Приемы быстрой работы в EDT/Git](https://infostart.ru/1c/articles/1657584/)
 
   ## Какой git-сервис выбрать?
