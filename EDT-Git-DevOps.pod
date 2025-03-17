@@ -37,9 +37,9 @@ git config --system core.longpaths true
 ```
 ### Большие файлы
 Добавьте следующий параметр:
-
-    http.postBuffer — 1048576000.
-
+```
+http.postBuffer — 1048576000.
+```
 При работе из командной строки используйте следующую команду:
 ```
 git config --global http.postBuffer 1048576000
@@ -47,10 +47,10 @@ git config --global http.postBuffer 1048576000
 ### Символы окончания строк 
 _Windows_
 Добавьте следующие параметры:
-
-    core.autocrlf — true;
-    core.safecrlf — true.
-
+```
+core.autocrlf — true;
+core.safecrlf — true.
+```
 При работе из командной строки используйте следующие команды:
 ```
 git config --global core.autocrlf true
@@ -58,10 +58,10 @@ git config --global core.safecrlf true
 ```
 _Linux и macOS_
 Добавьте следующие параметры:
-
-    core.autocrlf — input;
-    core.safecrlf — true.
-
+```
+core.autocrlf — input;
+core.safecrlf — true.
+```
 При работе из командной строки используйте следующие команды:
 ```
 git config --global core.autocrlf input
