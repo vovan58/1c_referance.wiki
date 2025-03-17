@@ -4,6 +4,70 @@
 
 [edt-plugin](https://github.com/topics/edt-plugin)
 
+## Установка и настройка git для edt
+[Настроить групповую разработку (ИТС)](https://its.1c.ru/db/edtdoc#content:10054:hdoc) :
+ 
+### Установка Git и Git LFS
+
+1. Скачайте и установите Git: https://git-scm.com/
+2. Скачайте и установите Git LFS: https://git-lfs.com/
+3. Настройте Git LFS для своей учетной записи. Для этого:
+        Запустите интерпретатор командной строки;
+        Выполните команду:
+```
+        git lfs install
+```
+В ответ вы получите:
+```
+        Git LFS initialized.
+```
+В результате выполнения этой команды в конфигурацию Git будут добавлены параметры, необходимые для работы с Git LFS. Вы можете увидеть их, нажав Окно > Параметры... > Групповая разработка > Git > Конфигурация > Настройки пользователя, или открыв файл конфигурации, который стандартно находится в каталоге пользователя `C:\Users\ИмяПользователя\.gitconfig`:
+```
+[filter "lfs"]
+	required = true
+	clean = git-lfs clean -- %f
+	smudge = git-lfs smudge -- %f
+	process = git-lfs filter-process
+```
+При работе из командной строки используйте следующую команду (консоль Git должна быть запущена от имени администратора):
+```
+git config --system core.longpaths true
+```
+### Большие файлы
+Добавьте следующий параметр:
+
+    http.postBuffer — 1048576000.
+
+При работе из командной строки используйте следующую команду:
+```
+git config --global http.postBuffer 1048576000
+```
+### Символы окончания строк 
+**_Windows_**
+Добавьте следующие параметры:
+
+    core.autocrlf — true;
+    core.safecrlf — true.
+
+При работе из командной строки используйте следующие команды:
+```
+git config --global core.autocrlf true
+git config --global core.safecrlf true
+```
+**_Linux и macOS_**
+Добавьте следующие параметры:
+
+    core.autocrlf — input;
+    core.safecrlf — true.
+
+При работе из командной строки используйте следующие команды:
+```
+git config --global core.autocrlf input
+git config --global core.safecrlf true
+```
+
+
+
 ## Какой git-сервис выбрать?
 
 Поможет таблица [Сравнение хостингов для проектов свободного программного обеспечения](https://ru.wikipedia.org/wiki/%D0%A1%D1%80%D0%B0%D0%B2%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5_%D1%85%D0%BE%D1%81%D1%82%D0%B8%D0%BD%D0%B3%D0%BE%D0%B2_%D0%B4%D0%BB%D1%8F_%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%BE%D0%B2_%D1%81%D0%B2%D0%BE%D0%B1%D0%BE%D0%B4%D0%BD%D0%BE%D0%B3%D0%BE_%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%BD%D0%BE%D0%B3%D0%BE_%D0%BE%D0%B1%D0%B5%D1%81%D0%BF%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D1%8F)
