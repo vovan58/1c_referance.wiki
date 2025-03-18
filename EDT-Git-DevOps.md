@@ -23,7 +23,9 @@ Git-flow и git от Atlassian : [Обучающие материалы](https:/
 trunk -based разработка
 [Магистральная разработка ](https://www.atlassian.com/ru/continuous-delivery/continuous-integration/trunk-based-development)
 
-GitLab flow
+GitLab flow : [https://docs.gitlab.com/topics/gitlab_flow.html](https://docs.gitlab.com/topics/plan_and_track/)
+
+
 
 
 
