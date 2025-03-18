@@ -20,6 +20,11 @@ Git-flow и git от Atlassian : [Обучающие материалы](https:/
 
 [Рабочий процесс Gitflow Workflow](https://www.atlassian.com/ru/git/tutorials/comparing-workflows/gitflow-workflow)
 
+trunk -based разработка
+[Магистральная разработка ](https://www.atlassian.com/ru/continuous-delivery/continuous-integration/trunk-based-development)
+
+GitLab flow
+
 
 
 
