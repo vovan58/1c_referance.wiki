@@ -13,6 +13,15 @@
 
 [Настроить групповую разработку (ИТС)](https://its.1c.ru/db/edtdoc#content:10054:hdoc) :
  
+## О групповой разработке 
+[Организация командной разработки в 1C:EDT - расширенная часть](https://vkvideo.ru/video-198342647_456239185?t=5s)
+
+Git-flow и git от Atlassian : [Обучающие материалы](https://www.atlassian.com/ru/git/tutorials)
+
+[Рабочий процесс Gitflow Workflow](https://www.atlassian.com/ru/git/tutorials/comparing-workflows/gitflow-workflow)
+
+
+
 
 ### Какой git-сервис выбрать?
 
