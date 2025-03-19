@@ -30,7 +30,16 @@ Git LFS initialized.
 ```
 git lfs migrate import --everything --include="*.bin"
 ```
+Первый push в удаленный репозитарий делаем из консоли
+```
+git push
+```
+или
+```
+git push --force
+```
 
+Для использования длинных полных имен файлов : 
 При работе из командной строки используйте следующую команду (консоль Git должна быть запущена от имени администратора):
 ```
 git config --system core.longpaths true
