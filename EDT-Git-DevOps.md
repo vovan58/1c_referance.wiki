@@ -3,6 +3,8 @@
 
 [Установка OpenJDK на Linux](https://www.dmosk.ru/miniinstruktions.php?mini=openjdk-install)
 
+[Центр загрузок Axiom JDK](https://axiomjdk.ru/pages/downloads/#/java-17-lts)
+
 [Приемы быстрой работы в EDT/Git](https://infostart.ru/1c/articles/1657584/)
 
 [edt-plugin](https://github.com/topics/edt-plugin)
