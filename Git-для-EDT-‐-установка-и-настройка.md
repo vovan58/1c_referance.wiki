@@ -28,7 +28,7 @@ Git LFS initialized.
 
 Для миграции используйте команду (для всех различных типов файлов подставить расширения вместо bin) 
 ```
-git lfs migrate import --evrything --include="*.bin"
+git lfs migrate import --everything --include="*.bin"
 ```
 
 При работе из командной строки используйте следующую команду (консоль Git должна быть запущена от имени администратора):
