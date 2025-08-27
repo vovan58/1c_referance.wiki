@@ -16,6 +16,8 @@
 [Внедрение поддержки конфигурации поставщика в проект на EDT](https://infostart.ru/1c/articles/1978759/)
 
 [Настроить групповую разработку (ИТС)](https://its.1c.ru/db/edtdoc#content:10054:hdoc) :
+
+[Курс Mastering Git](https://sky.pro/courses/git)
  
 ## О групповой разработке 
 [Организация командной разработки в 1C:EDT - расширенная часть](https://vkvideo.ru/video-198342647_456239185?t=5s)
