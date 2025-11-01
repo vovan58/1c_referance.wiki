@@ -152,6 +152,8 @@ libsybdb5 1.1.36
 
 [Подключение ИБ 1С через unix-сокет PostgreSQL](http://www.gilev.ru/unixsocket/)
 
+[Создать RAM диск в Windows 10 и 11](https://winitpro.ru/index.php/2018/10/24/sozdat-ram-disk-na-windows-server/?ysclid=mhelxoprq5196865057)
+
 ## Бэкапы
 
 [Резервное копирование PostgreSQL (Моск)](https://www.dmosk.ru/miniinstruktions.php?mini=postgresql-dump)
