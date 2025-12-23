@@ -40,5 +40,7 @@
 
 [1С:Предприятие 8. Конфигурация «Система проектирования прикладных решений». Редакция 2.0. Руководство пользователя](https://its.1c.ru/db/sppr2doc)
 
+[Бесплатный конструктор ТЗ на внедрение проекта 1С](https://erp-it.ru/services/besplatnyy-konstruktor-tz-po-vnedreniyu-proyekta-1c/)
 
+[Онлайн-калькулятор ERP-проектов 1С](https://erp-it.ru/services/onlayn-kalkulyator-erp-proyektov-1c)
 
