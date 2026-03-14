@@ -66,3 +66,4 @@ sudo ufw status verbose
 
 [Команда xargs Linux](https://losst.pro/komanda-xargs-linux) - конвеер с аргументами!!!
 [Команды Linux от Selectel](https://slc.tl/commands)
+[Red Hat](https://slc.tl/redhat)
