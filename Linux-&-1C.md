@@ -65,3 +65,4 @@ sudo ufw status verbose
 [Установка драйверов HASP в линукс](http://www.gilev.ru/hasplinux/?ysclid=m5sqmc7bja75890110)
 
 [Команда xargs Linux](https://losst.pro/komanda-xargs-linux) - конвеер с аргументами!!!
+[Команды Linux от Selectel](https://slc.tl/commands)
