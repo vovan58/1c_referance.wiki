@@ -6,3 +6,4 @@ Welcome to the 1c_referance wiki!
 
 варианты дополнения 
 
+[Обзор Thunderobot 911 Plus X](https://megaobzor.com/review-Thunderobot-911-Plus-X.html?ysclid=mqatyjypiu252435064)
